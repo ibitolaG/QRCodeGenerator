@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>QR Code Generator</h1>
+        
+        <div class="input-section">
+            <label for="dataInput">Enter URL or Text:</label>
+            <input 
+                type="text" 
+                id="dataInput" 
+                placeholder="https://example.com" 
+                value="https://bit.ly/ICFCWLL"
+            >
+            
+            <div class="options">
+                <div class="option-group">
+                    <label for="fillColor">QR Code Color:</label>
+                    <input type="color" id="fillColor" value="#ffffff">
+                </div>
+                
+                <div class="option-group">
+                    <label>
+                        <input type="checkbox" id="transparentBg" checked>
+                        Transparent Background
+                    </label>
+                </div>
+                
+                <div class="option-group" id="bgColorGroup" style="display: none;">
+                    <label for="bgColor">Background Color:</label>
+                    <input type="color" id="bgColor" value="#000000">
+                </div>
+            </div>
+            
+            <button id="generateBtn">Generate QR Code</button>
+        </div>
+        
+        <div class="output-section" id="outputSection" style="display: none;">
+            <h2>Your QR Code</h2>
+            <div id="qrcode"></div>
+            <button id="downloadBtn">Download QR Code</button>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
